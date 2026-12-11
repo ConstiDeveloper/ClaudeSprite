@@ -1,0 +1,11 @@
+{
+  "name": "claudesprite",
+  "owner": { "name": "ClaudeSprite contributors" },
+  "plugins": [
+    {
+      "name": "claudesprite",
+      "source": "./",
+      "description": "A lively pixel-art companion beside the Claude Code message box. Unofficial fan mod."
+    }
+  ]
+}

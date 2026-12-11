@@ -1,0 +1,7 @@
+# Written by Claude Code on this machine; not part of the mod.
+.claude/
+.claude-plugin/types/
+tsconfig.json
+node_modules/
+dist/
+*.log

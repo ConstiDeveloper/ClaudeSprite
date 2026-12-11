@@ -1,0 +1,12 @@
+{
+  "name": "claudesprite",
+  "version": "0.2.0",
+  "description": "ClaudeSprite: a lively pixel-art companion that sits on the message box and reacts to what Claude Code is doing. Unofficial fan mod.",
+  "author": {
+    "name": "ClaudeSprite contributors"
+  },
+  "homepage": "https://github.com/ConstiDeveloper/ClaudeSprite",
+  "repository": "https://github.com/ConstiDeveloper/ClaudeSprite",
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
